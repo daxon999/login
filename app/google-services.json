@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "790123711351",
+    "project_id": "login-e980c",
+    "storage_bucket": "login-e980c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790123711351:android:85eb59864ae880420c2f72",
+        "android_client_info": {
+          "package_name": "com.dxn.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGKmuyTnREY_NwBDE1EjKl_nQ3bm-otVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
